@@ -1,3 +1,4 @@
 Welcome to the AndroidDemo wiki!
+# "文件读取":https://github.com/guduliyang/AndroidDemo/blob/master/app/src/main/java/com/crazy/test/androiddemo/file/FileDeal.java
 
-* "GitHub":https://github.com/
+
